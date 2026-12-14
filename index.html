@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fithub Gym - الشيخ زايد</title>
+    <!-- خط Cairo العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- مكتبة الأيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- ملف التنسيق -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل (Navbar) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-dumbbell"></i>
+                <div>
+                    <span>FITHUB</span>
+                    <small>STRONGER EVERYDAY</small>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="active">الرئيسية</a>
+                <a href="#features">المميزات</a>
+                <a href="#programs">البرامج</a>
+                <a href="#about">عن الجيم</a>
+                <a href="#pricing">الاشتراكات</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary open-modal" data-plan="باقة عامة">اشترك الآن</button>
+                <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="subtitle">ابنِ قوتك. ابنِ ثقتك بنفسك.</span>
+            <h1>كن النسخة<br><span class="highlight">الأقوى منك</span></h1>
+            <p>انضم إلى مجتمع رياضي متكامل يدفعك للأمام، يدعمك، ويساعدك على تحقيق أهدافك البدنية في قلب الشيخ زايد.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary open-modal" data-plan="اشتراك جديد">اشترك الآن <i class="fa-solid fa-arrow-left"></i></button>
+                <button class="btn btn-outline" id="openVideo"><i class="fa-solid fa-play"></i> جولة في الجيم</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط المميزات (Features Bar) -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <div>
+                        <h3>أحدث الأجهزة</h3>
+                        <p>معدات عالمية عالية الجودة لتمارين فعالة وآمنة لجميع المستويات.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <div>
+                        <h3>مدربون معتمدون</h3>
+                        <p>نخبة من المدربين ذوي الخبرة لمتابعتك وتوجيهك في كل خطوة.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                    <div>
+                        <h3>خطط مخصصة</h3>
+                        <p>برامج تدريبية وأنظمة غذائية مصممة خصيصاً لهدفك ونمط حياتك.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <div>
+                        <h3>بيئة محفزة</h3>
+                        <p>أجواء إيجابية ومشجعة تضمن لك الاستمرارية والالتزام الدائم.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- البرامج التدريبية (Programs Section) -->
+    <section id="programs" class="programs-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">برامجنا التدريبية</span>
+                <h2>تدرّب. ركّز. حقق هدفك.</h2>
+            </div>
+
+            <div class="programs-grid">
+                <!-- برنامج 1 -->
+                <div class="program-card">
+                    <div class="program-img">
+                        <img src="بناء العضلات والقوة.avif" alt="تدريب القوة">
+                    </div>
+                    <div class="program-info">
+                        <i class="fa-solid fa-weight-hanging program-icon"></i>
+                        <h3>بناء العضلات والقوة</h3>
+                        <p>تمارين أوزان حرة وأجهزة متخصصة لزيادة الكتلة العضلية والقوة البدنية.</p>
+                        <button class="learn-more open-modal" data-plan="برنامج بناء العضلات">احجز حصتك <i class="fa-solid fa-arrow-left"></i></button>
+                    </div>
+                </div>
+
+                <!-- برنامج 2 -->
+                <div class="program-card">
+                    <div class="program-img">
+                        <img src="حرق الدهون والتنشيف.avif" alt="حرق الدهون">
+                    </div>
+                    <div class="program-info">
+                        <i class="fa-solid fa-fire program-icon"></i>
+                        <h3>حرق الدهون والتنشيف</h3>
+                        <p>برامج كارديو و HIIT مكثفة لخسارة الوزن الزائد والوصول لجسم مثالي.</p>
+                        <button class="learn-more open-modal" data-plan="برنامج حرق الدهون">احجز حصتك <i class="fa-solid fa-arrow-left"></i></button>
+                    </div>
+                </div>
+
+                <!-- برنامج 3 -->
+                <div class="program-card">
+                    <div class="program-img">
+                        <img src="التدريب الوظيفي.avif" alt="التدريب الوظيفي">
+                    </div>
+                    <div class="program-info">
+                        <i class="fa-solid fa-person-running program-icon"></i>
+                        <h3>التدريب الوظيفي</h3>
+                        <p>تحسين اللياقة البدنية، المرونة، وقوة التحمل للأداء الرياضي واليومي.</p>
+                        <button class="learn-more open-modal" data-plan="التدريب الوظيفي">احجز حصتك <i class="fa-solid fa-arrow-left"></i></button>
+                    </div>
+                </div>
+
+                <!-- برنامج 4 -->
+                <div class="program-card">
+                    <div class="program-img">
+                        <img src="FIT.webp" alt="التأهيل والاستشفاء">
+                    </div>
+                    <div class="program-info">
+                        <i class="fa-solid fa-heart-pulse program-icon"></i>
+                        <h3>اللياقة والاستشفاء</h3>
+                        <p>تمارين إطالة وتأهيل بدني لتقوية المفاصل وتجنب الإصابات الرياضية.</p>
+                        <button class="learn-more open-modal" data-plan="اللياقة والاستشفاء">احجز حصتك <i class="fa-solid fa-arrow-left"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- عن الجيم (About Section) -->
+    <section id="about" class="about-section">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="gym.avif" alt="صالة Fithub">
+                <div class="experience-badge">
+                    <span>+1000</span>
+                    <small>عضو نشط</small>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">عن FITHUB</span>
+                <h2>أكثر من مجرد جيم،<br>نحن مجتمع رياضي متكامل.</h2>
+                <p>في Fithub الشيخ زايد، نؤمن بأن الرياضة أسلوب حياة. مهمتنا هي مساعدتك على الاستمرار، بناء جسم أقوى، والعيش بصحة أفضل.</p>
+                <p>مهما كان مستواك الحالي، نوفر لك المساحة المجهزة بالكامل والدعم الفني الذي تحتاجه للوصول إلى هدفك بأسرع وقت.</p>
+                <button class="btn btn-primary open-modal" data-plan="عضوية Fithub">انضم لمجتمعنا <i class="fa-solid fa-arrow-left"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- باقات الاشتراك (Pricing Section) -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">خطط الأسعار</span>
+                <h2>اختر الباقة المناسبة لك</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>الباقة الشهرية</h3>
+                    <div class="price">1,200 <span>ج.م / شهر</span></div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> دخول غير محدود للجيم</li>
+                        <li><i class="fa-solid fa-check"></i> قياس InBody مجاني</li>
+                        <li><i class="fa-solid fa-check"></i> متابعة عامة من المدربين</li>
+                        <li><i class="fa-solid fa-check"></i> خزائن ملابس مؤمنة</li>
+                    </ul>
+                    <button class="btn btn-outline open-modal" data-plan="الباقة الشهرية - 1200 ج.م">اشترك الآن</button>
+                </div>
+
+                <div class="price-card popular">
+                    <div class="badge">الأكثر طلباً</div>
+                    <h3>باقة 3 شهور</h3>
+                    <div class="price">3,000 <span>ج.م / 3 شهور</span></div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> دخول غير محدود للجيم</li>
+                        <li><i class="fa-solid fa-check"></i> 3 قياسات InBody مجانية</li>
+                        <li><i class="fa-solid fa-check"></i> برنامج تدريبي وغذائي مخصص</li>
+                        <li><i class="fa-solid fa-check"></i> تجميد الاشتراك حتى أسبوعين</li>
+                    </ul>
+                    <button class="btn btn-primary open-modal" data-plan="باقة 3 شهور - 3000 ج.م">اشترك الآن</button>
+                </div>
+
+                <div class="price-card">
+                    <h3>الباقة السنوية</h3>
+                    <div class="price">8,500 <span>ج.م / سنة</span></div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> دخول غير محدود طوال العام</li>
+                        <li><i class="fa-solid fa-check"></i> قياس InBody شهرياً</li>
+                        <li><i class="fa-solid fa-check"></i> 4 حصص تدريب شخصي (PT) مجاناً</li>
+                        <li><i class="fa-solid fa-check"></i> دعوات مجانية للأصدقاء</li>
+                    </ul>
+                    <button class="btn btn-outline open-modal" data-plan="الباقة السنوية - 8500 ج.م">اشترك الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- معلومات التواصل والفوتر (Contact & Footer) -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="contact-bar">
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>العنوان</h4>
+                        <p>طريق وصلة دهشور، الشيخ زايد، الجيزة</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>الهاتف / واتساب</h4>
+                        <p dir="ltr">011 11229666</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>البريد الإلكتروني</h4>
+                        <p>info@fithub-zayed.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h4>مواعيد العمل</h4>
+                        <p>يومياً: 6:00 صباحاً - 12:00 منتصف الليل</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خريطة جوجل مابس -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.022671158319!2d30.9613961!3d30.0305177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14585939e9070d85%3A0x74e78baec64ad783!2sFithub!5e0!3m2!1sar!2seg!4v1700000000000!5m2!1sar!2seg" 
+                    width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 <strong>FITHUB GYM</strong> - الشيخ زايد</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة الاشتراك المنبثقة (Booking Modal) -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3>ابدأ رحلتك الرياضية الآن</h3>
+            <p>سجل بياناتك وسيتواصل معك فريق Fithub لتفعيل اشتراكك.</p>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>الاسم بالكامل</label>
+                    <input type="text" id="userName" required placeholder="أدخل اسمك">
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف (واتساب)</label>
+                    <input type="tel" id="userPhone" required placeholder="01xxxxxxxxx">
+                </div>
+                <div class="form-group">
+                    <label>الباقة المختارة</label>
+                    <input type="text" id="selectedPlan" readonly>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">تأكيد الحجز</button>
+            </form>
+            <div id="formSuccess" class="success-msg" style="display: none;">
+                <i class="fa-solid fa-circle-check"></i> تم استلام طلبك بنجاح! سنتواصل معك قريباً.
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة الفيديو (Video Modal) -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content video-modal-content">
+            <span class="close-modal" id="closeVideo">&times;</span>
+            <div class="video-placeholder">
+                <i class="fa-solid fa-dumbbell"></i>
+                <h3>جولة داخل صالات Fithub الشيخ زايد</h3>
+                <p>مجهزون بأحدث معدات القوة والكارديو بمساحات واسعة وتكييف مركزي.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
