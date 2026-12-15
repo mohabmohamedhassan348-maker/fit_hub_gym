@@ -50,4 +50,39 @@ document.addEventListener('DOMContentLoaded', () => {
             if (e.target === videoModal) videoModal.style.display = 'none';
         });
     }
+    // التعامل مع أزرار تحميل تطبيق Fithub
+document.addEventListener("DOMContentLoaded", () => {
+  const storeButtons = document.querySelectorAll(".app-store-buttons .store-btn");
+  const statusNote = document.getElementById("app-status-note");
+
+  storeButtons.forEach((btn) => {
+    btn.addEventListener("click", (event) => {
+      const href = btn.getAttribute("href");
+      const storeName = btn.getAttribute("data-store") || "المتجر";
+
+      // لو الرابط لسه "#" قبل إضافة رابط المتجر الفعلي
+      if (!href || href.trim() === "#") {
+        event.preventDefault();
+        if (statusNote) {
+          statusNote.textContent = `رابط ${storeName} سيتم إضافته فور اعتماد النسخة النهائية أو يمكنك التواصل معنا على واتساب 01111229666.`;
+        }
+      }
+    });
+  });
+});
+document.addEventListener("DOMContentLoaded", () => {
+  const appBtn = document.querySelector(".fh-hero-app-btn");
+  if (!appBtn) return;
+
+  appBtn.addEventListener("click", (e) => {
+    const targetSelector = appBtn.getAttribute("href");
+    if (!targetSelector || !targetSelector.startsWith("#")) return;
+
+    const targetEl = document.querySelector(targetSelector);
+    if (targetEl) {
+      e.preventDefault();
+      targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+});
 });
